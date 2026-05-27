@@ -87,16 +87,4 @@ Dados de vendas de 2019 armazenados no Unity Catalog Volume:
 - Formato: CSV
 - Período: Janeiro a Dezembro de 2019
 
-## 👤 Autor
 
-**Bruna Santos**
-- Email: santos.brust@gmail.com
-- GitHub: [@brunasantos114](https://github.com/brunasantos114)
-
-## 📄 Licença
-
-Este projeto é de código aberto e está disponível para fins educacionais.
-
----
-
-⭐ Se este projeto foi útil para você, considere dar uma estrela no repositório!
